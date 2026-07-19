@@ -1,0 +1,13 @@
+===== ESTADO DE CUENTA - TARJETA DE CREDITO =====
+
+Detalle de transacciones:
+ID: 1 - Supermercado Automercado - $60.00
+ID: 2 - Gasolinera UNO - $40.00
+ID: 3 - Restaurante Spoon - $30.00
+ID: 4 - Tienda de skin care - $70.00
+ID: 5 - Farmacia La Bomba - $20.00
+
+Monto total de contado: $220.00
+Monto total con interes (2.6%): $225.72
+Cash back aplicado (0.1%): $0.22
+Monto final a pagar: $225.50
